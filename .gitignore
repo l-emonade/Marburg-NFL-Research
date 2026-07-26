@@ -1,0 +1,20 @@
+# Raw data is not redistributed with this project.
+*.csv
+*.xlsx
+data/
+
+# Notebook and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local environments and editor settings
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+
+# Generated outputs
+outputs/
+figures/
